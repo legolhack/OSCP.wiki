@@ -41,7 +41,7 @@ obtenir un shell
  python3 -c "import pty; pty.spawn('/bin/bash')"
 cat /root/proof.txt
 
-#BBSCute
+# BBSCute
 sudo nmap -sC -sV -sT -Pn 192.168.182.128
 Starting Nmap 7.92 ( https://nmap.org ) at 2023-04-02 16:15 CEST
 Nmap scan report for 192.168.182.128
