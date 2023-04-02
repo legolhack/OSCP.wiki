@@ -1,0 +1,32 @@
+# sar2html
+1. **Enumeration**
+sudo nmap -sS  -Pn 192.168.182.35                
+Starting Nmap 7.92 ( https://nmap.org ) at 2023-04-02 10:54 CEST
+Nmap scan report for 192.168.182.35
+Host is up (0.029s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT   STATE SERVICE
+22/tcp open  ssh
+80/tcp open  http
+
+Starting Nmap 7.92 ( https://nmap.org ) at 2023-04-02 10:56 CEST
+Pre-scan script results:
+|_broadcast-avahi-dos: ERROR: Script execution failed (use -d to debug)
+Nmap scan report for 192.168.182.35
+Host is up (0.028s latency).
+
+PORT   STATE SERVICE
+80/tcp open  http
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+| http-enum: 
+|   /robots.txt: Robots file
+|_  /phpinfo.php: Possible information file
+|_http-csrf: Couldn't find any CSRF vulnerabilities
+
+Robots.txt
+http://192.168.182.35/sar2HTML
+
+2. **Exploit** 
+
+
