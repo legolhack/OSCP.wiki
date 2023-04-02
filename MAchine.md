@@ -41,6 +41,8 @@ obtenir un shell
  python3 -c "import pty; pty.spawn('/bin/bash')"
 cat /root/proof.txt
 
+#Amaterasu
+
 
 
 
